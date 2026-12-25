@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DXN | غيّر حياتك وابدأ مشروعك مجاناً</title>
+<!-- استبدل SITE_URL برابط موقعك الحقيقي (3 مواضع) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="SITE_URL/offer.html">
+<meta property="og:title" content="غيّر حياتك وابدأ مشروعك مع DXN">
+<meta property="og:description" content="التسجيل مجاني. اخدم من دارك. تواصل معنا عبر واتساب.">
+<meta property="og:image" content="SITE_URL/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="SITE_URL/preview.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#14307a;--green:#14803c;--red:#d5202a;--bg:#f5faf6;--card:#fff;--ink:#17213a}
+*{box-sizing:border-box;margin:0}
+body{font-family:Cairo,Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;padding-bottom:100px;overflow-x:hidden}
+.w{max-width:960px;margin:auto;padding:28px 18px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.35;color:var(--blue);font-weight:900}
+h2{color:var(--blue);margin-bottom:14px}
+.poster{width:100%;border-radius:24px;box-shadow:0 20px 45px #14307a40}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:50px;padding:13px 26px;font:700 1.05rem Cairo,Tahoma,sans-serif;color:#fff;cursor:pointer;text-decoration:none;transition:transform .2s,box-shadow .2s;margin:6px 0}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 22px #0003}
+.btn:focus-visible{outline:3px solid #f5b400;outline-offset:3px}
+.wa{background:var(--green);animation:p 2s infinite}
+.vo{background:var(--blue)}
+@keyframes p{0%{box-shadow:0 0 0 0 #14803c99}70%{box-shadow:0 0 0 16px #14803c00}100%{box-shadow:0 0 0 0 #14803c00}}
+ul{list-style:none;padding:0}
+.list li{background:var(--card);border-right:6px solid var(--green);border-radius:12px;padding:12px 18px;margin:10px 0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-right:22px}
+.cta{background:linear-gradient(135deg,var(--blue),var(--green));color:#fff;border-radius:26px;padding:32px 20px;text-align:center}
+.cta h2{color:#fff}
+small{display:block;opacity:.75;margin-top:18px;text-align:center}
+.float{position:fixed;bottom:16px;left:16px;right:16px;max-width:420px;margin:auto;z-index:5}
+.float .btn{width:100%}
+.leaf{position:fixed;top:-30px;width:18px;height:18px;background:#4caf50;border-radius:0 100%;opacity:.55;pointer-events:none;animation:f linear infinite}
+@keyframes f{to{transform:translate(60px,110vh) rotate(400deg)}}
+@media(max-width:720px){.hero,.steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.leaf{display:none}.wa{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="w hero">
+  <div>
+    <h1>غيّر حياتك<br>وابدأ مشروعك الخاص</h1>
+    <p>هل تبحث عن دخل إضافي من منزلك وبأوقات مرنة؟ انضم إلى شركة DXN العالمية في مجال منتجات الصحة والعافية. التسجيل مجاني.</p>
+    <a class="btn wa" data-wa>💬 سجّل مجاناً عبر واتساب</a>
+    <button class="btn vo" id="voice" aria-pressed="false">🔊 استمع للعرض</button>
+    <p id="msg" role="status"></p>
+  </div>
+  <img class="poster" src="poster.jpg" alt="ملصق DXN: عائلة مغربية مع منتجات الشركة">
+</section>
+<section class="w">
+  <h2>ماذا نقدم لك؟</h2>
+  <ul class="list">
+    <li>💵 إمكانية تنمية دخل شهري إضافي حسب مجهودك ومبيعاتك.</li>
+    <li>🆓 تسجيل وعضوية مجانية.</li>
+    <li>🌍 عمل دولي يمكنك إدارته من هاتفك.</li>
+    <li>🎓 تدريب ودعم مستمر خطوة بخطوة.</li>
+    <li>🏆 مشروعك الخاص لعائلتك ومستقبلك.</li>
+  </ul>
+</section>
+<section class="w">
+  <h2>كيف تبدأ؟</h2>
+  <ol class="steps">
+    <li>أرسل رسالة «مهتم بالتسجيل» على واتساب.</li>
+    <li>نساعدك في التسجيل المجاني خطوة بخطوة.</li>
+    <li>تعرّف على المنتجات وابدأ التدريب.</li>
+  </ol>
+</section>
+<section class="w">
+  <div class="cta">
+    <h2>ابدأ اليوم مجاناً 🚀</h2>
+    <p dir="ltr">+212 694 487 360</p>
+    <a class="btn wa" data-wa>أرسل «مهتم بالتسجيل»</a>
+  </div>
+  <small>الدخل غير مضمون، ويتوقف على المبيعات والمجهود وقد يتطلب مصاريف لشراء المنتجات. المنتجات ليست أدوية ولا تعالج الأمراض.</small>
+</section>
+</main>
+<div class="float"><a class="btn wa" data-wa>💬 تواصل معنا الآن</a></div>
+<script>
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/212694487360?text='+encodeURIComponent('مهتم بالتسجيل');a.target='_blank';a.rel='noopener'});
+for(let i=0;i<14;i++){const l=document.createElement('i');l.className='leaf';l.style.cssText=`left:${Math.random()*100}%;animation-duration:${8+Math.random()*9}s;animation-delay:${-Math.random()*12}s`;document.body.append(l)}
+const btn=document.getElementById('voice'),msg=document.getElementById('msg');
+const text=['مرحباً بكم.','هل تبحثون عن دخل إضافي من المنزل وبأوقات مرنة؟','شركة دي إكس إن العالمية تفتح لكم الباب.','التسجيل والعضوية مجانيان، مع تدريب ودعم خطوة بخطوة.','للتسجيل، أرسلوا رسالة: مهتم بالتسجيل، عبر الواتساب.'];
+// إذا وضعت تسجيلاً باسم voice.mp3 بجانب الصفحة فسيُستعمل بدل الصوت الآلي
+const audio=new Audio('voice.mp3');let on=false,hasFile=false;
+audio.oncanplaythrough=()=>hasFile=true;audio.onended=()=>set(false);
+function set(v){on=v;btn.textContent=v?'⏹ إيقاف الصوت':'🔊 استمع للعرض';btn.setAttribute('aria-pressed',v)}
+btn.onclick=()=>{
+  const s=window.speechSynthesis;
+  if(on){audio.pause();audio.currentTime=0;s&&s.cancel();return set(false)}
+  msg.textContent='';
+  if(hasFile){audio.play();return set(true)}
+  if(!s){msg.textContent='متصفحك لا يدعم القراءة الصوتية. جرّب Chrome أو Safari.';return}
+  s.cancel();const v=s.getVoices(),ar=v.find(x=>x.lang.startsWith('ar'));
+  if(v.length&&!ar){msg.textContent='لا يوجد صوت عربي في جهازك. فعّله من إعدادات تحويل النص إلى كلام.';return}
+  set(true);
+  text.forEach((t,i)=>{const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';if(ar)u.voice=ar;u.rate=.92;if(i==text.length-1)u.onend=()=>set(false);s.speak(u)});
+};
+</script>
+</body>
+</html>
